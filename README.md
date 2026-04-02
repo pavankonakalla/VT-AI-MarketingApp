@@ -95,6 +95,18 @@ Click **"Download Full Results (Excel)"** to get one Excel file with:
 - Missing skills per resume
 - Draft reply message ready to copy-paste
 
+## LinkedIn Profile Finder (Tab 2)
+
+The app also has a **LinkedIn Profile Finder** tab:
+
+1. Paste a **Job Description** into the text box
+2. The tool automatically extracts **role, skills, location, and experience** from the JD
+3. It searches Google for matching **LinkedIn profiles** (`site:linkedin.com/in/`)
+4. Results show **clickable profile links** you can open directly
+5. Download the list as an **Excel sheet**
+
+This helps the team quickly find candidates on LinkedIn without manually searching.
+
 ## Project Structure
 
 ```
